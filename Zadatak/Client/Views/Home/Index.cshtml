@@ -1,0 +1,125 @@
+﻿@model Common.Interfaces.BookPurchase
+
+@{
+    Layout = null; // ili zadrži svoj Layout ako imaš već defaultni
+}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+<div class="container mt-5">
+
+    <h2 class="mb-4">Buy a Book</h2>
+
+    <!-- 1) Validacioni summary -->
+    @Html.ValidationSummary(true, "", new { @class = "text-danger mb-2" })
+
+    <!-- 2) Prikaz poruke iz TC (samo jednom!) -->
+    @if (ViewBag.Message != null)
+    {
+        <div class="alert alert-info">
+            @ViewBag.Message
+        </div>
+    }
+
+    <div class="row">
+        <!-- Levo: lista knjiga i korisnika -->
+        <div class="col-md-6">
+            <h5 class="mb-2">All available books</h5>
+            <table class="table table-sm table-striped table-bordered">
+                <thead class="table-light">
+                    <tr>
+                        <th>Name</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var book in ((Dictionary<string, Common.Interfaces.Models.Book>)ViewBag.AllBooks))
+                    {
+                        <tr>
+                            <td>@book.Key</td>
+                            <td>@book.Value.Quantity</td>
+                            <td>@book.Value.Price</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+            <h5 class="mt-4 mb-2">All clients</h5>
+            <div style="max-height: 300px; overflow-y:auto;">
+                <table class="table table-sm table-striped table-bordered">
+                    <thead class="table-light">
+                        <tr>
+                            <th>UserId</th>
+                            <th>Name</th>
+                            <th>Balance</th>
+                            <th>Card</th>
+                            <th>Exp</th>
+                            <th>CVV</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var cl in (List<Common.Interfaces.Models.BankClient>)ViewBag.AllClients)
+                        {
+                            <tr>
+                                <td>@cl.Id</td>
+                                <td>@cl.Name</td>
+                                <td>@cl.Balance</td>
+                                <td>@cl.CardNumber</td>
+                                <td>@cl.Expiration</td>
+                                <td>@cl.CVV</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Desno: Forma za kupovinu -->
+        <div class="col-md-6">
+            <div class="card shadow-sm p-4">
+                @using (Html.BeginForm("Index", "Home", FormMethod.Post, new { @class = "row g-3" }))
+                {
+                    <div class="mb-2">
+                        @Html.LabelFor(m => m.BookName, new { @class = "form-label" })
+                        @Html.TextBoxFor(m => m.BookName, new { @class = "form-control", @placeholder = "Book name" })
+                        @Html.ValidationMessageFor(m => m.BookName, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="mb-2">
+                        @Html.LabelFor(m => m.Quantity, new { @class = "form-label" })
+                        @Html.TextBoxFor(m => m.Quantity, new { @class = "form-control", type = "number", min = "1", @placeholder = "Quantity" })
+                        @Html.ValidationMessageFor(m => m.Quantity, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="mb-2">
+                        @Html.LabelFor(m => m.BuyerName, new { @class = "form-label" })
+                        @Html.TextBoxFor(m => m.BuyerName, new { @class = "form-control", @placeholder = "UserId" })
+                        @Html.ValidationMessageFor(m => m.BuyerName, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="mb-2">
+                        @Html.LabelFor(m => m.CardNumber, new { @class = "form-label" })
+                        @Html.TextBoxFor(m => m.CardNumber, new { @class = "form-control", @placeholder = "Card number" })
+                        @Html.ValidationMessageFor(m => m.CardNumber, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="mb-2">
+                        @Html.LabelFor(m => m.Expiration, new { @class = "form-label" })
+                        @Html.TextBoxFor(m => m.Expiration, new { @class = "form-control", @placeholder = "MM/YY" })
+                        @Html.ValidationMessageFor(m => m.Expiration, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="mb-2">
+                        @Html.LabelFor(m => m.CVV, new { @class = "form-label" })
+                        @Html.PasswordFor(m => m.CVV, new { @class = "form-control", @placeholder = "CVV" })
+                        @Html.ValidationMessageFor(m => m.CVV, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary mt-3">Buy</button>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

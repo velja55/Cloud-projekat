@@ -1,0 +1,540 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FBCC50B-A13F-4ED2-9ADE-4EFBA6DE6FCE}|Bookstore\\Bookstore.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\bookstore\\bookstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FBCC50B-A13F-4ED2-9ADE-4EFBA6DE6FCE}|Bookstore\\Bookstore.csproj|solutionrelative:bookstore\\bookstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E44F29D9-5B81-4F55-AE09-D221785C6E5D}|TransactionCoordinator\\TransactionCoordinator.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\transactioncoordinator\\transactioncoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E44F29D9-5B81-4F55-AE09-D221785C6E5D}|TransactionCoordinator\\TransactionCoordinator.csproj|solutionrelative:transactioncoordinator\\transactioncoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37EAB0E3-9AB2-4313-BC53-68EF65B77B2C}|Bank\\Bank.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\bank\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37EAB0E3-9AB2-4313-BC53-68EF65B77B2C}|Bank\\Bank.csproj|solutionrelative:bank\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37EAB0E3-9AB2-4313-BC53-68EF65B77B2C}|Bank\\Bank.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37EAB0E3-9AB2-4313-BC53-68EF65B77B2C}|Bank\\Bank.csproj|solutionrelative:bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0012E670-8669-4D3D-B891-539F4E668622}|Validator\\Validator.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\validator\\bookvalidatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0012E670-8669-4D3D-B891-539F4E668622}|Validator\\Validator.csproj|solutionrelative:validator\\bookvalidatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0012E670-8669-4D3D-B891-539F4E668622}|Validator\\Validator.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\validator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0012E670-8669-4D3D-B891-539F4E668622}|Validator\\Validator.csproj|solutionrelative:validator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0012E670-8669-4D3D-B891-539F4E668622}|Validator\\Validator.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\validator\\validator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0012E670-8669-4D3D-B891-539F4E668622}|Validator\\Validator.csproj|solutionrelative:validator\\validator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\ibank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\ibank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\bookpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\bookpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\views\\home\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\views\\home\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\views\\bookstore\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\views\\bookstore\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\views\\bookstore\\buy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\views\\bookstore\\buy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\controllers\\bookstorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\controllers\\bookstorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\itransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\itransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A64C5A29-92FE-4C64-A032-9F501437E259}|Zadatak\\Zadatak.sfproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\zadatak\\applicationpackageroot\\applicationmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A64C5A29-92FE-4C64-A032-9F501437E259}|Zadatak\\Zadatak.sfproj|solutionrelative:zadatak\\applicationpackageroot\\applicationmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\ibookstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\ibookstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\itransactioncoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\itransactioncoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\models\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\models\\validationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\ibookvalidatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\ibookvalidatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\models\\bankclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\models\\bankclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A64C5A29-92FE-4C64-A032-9F501437E259}|Zadatak\\Zadatak.sfproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\zadatak\\startupservices.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A64C5A29-92FE-4C64-A032-9F501437E259}|Zadatak\\Zadatak.sfproj|solutionrelative:zadatak\\startupservices.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A64C5A29-92FE-4C64-A032-9F501437E259}|Zadatak\\Zadatak.sfproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\zadatak\\applicationparameters\\local.5node.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A64C5A29-92FE-4C64-A032-9F501437E259}|Zadatak\\Zadatak.sfproj|solutionrelative:zadatak\\applicationparameters\\local.5node.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A64C5A29-92FE-4C64-A032-9F501437E259}|Zadatak\\Zadatak.sfproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\zadatak\\applicationparameters\\local.1node.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A64C5A29-92FE-4C64-A032-9F501437E259}|Zadatak\\Zadatak.sfproj|solutionrelative:zadatak\\applicationparameters\\local.1node.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E44F29D9-5B81-4F55-AE09-D221785C6E5D}|TransactionCoordinator\\TransactionCoordinator.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\transactioncoordinator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E44F29D9-5B81-4F55-AE09-D221785C6E5D}|TransactionCoordinator\\TransactionCoordinator.csproj|solutionrelative:transactioncoordinator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\common.interfaces\\models\\transactionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBA9360-6BF9-4644-A6DB-01F411DC167A}|Common.Interfaces\\Common.Interfaces.csproj|solutionrelative:common.interfaces\\models\\transactionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0012E670-8669-4D3D-B891-539F4E668622}|Validator\\Validator.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\validator\\packageroot\\servicemanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0012E670-8669-4D3D-B891-539F4E668622}|Validator\\Validator.csproj|solutionrelative:validator\\packageroot\\servicemanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|c:\\users\\lukic\\desktop\\master\\cloud\\zadatak\\client\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47D4DD7D-DDBF-4A8A-B4ED-3850BFCCBB46}|Client\\Client.csproj|solutionrelative:client\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0849e941-4665-42e5-8dd0-e4c8da15dbd0}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookPurchase.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\BookPurchase.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\BookPurchase.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\BookPurchase.cs",
+              "RelativeToolTip": "Common.Interfaces\\BookPurchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:19:53.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Validator.csproj",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\Validator.csproj",
+              "RelativeDocumentMoniker": "Validator\\Validator.csproj",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\Validator.csproj",
+              "RelativeToolTip": "Validator\\Validator.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-01T19:07:07.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\Program.cs",
+              "RelativeDocumentMoniker": "Validator\\Program.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\Program.cs",
+              "RelativeToolTip": "Validator\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T18:43:51.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Bank\\Program.cs",
+              "RelativeDocumentMoniker": "Bank\\Program.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Bank\\Program.cs",
+              "RelativeToolTip": "Bank\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:42:20.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Client\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Client\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAqwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T18:43:00.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBank.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\IBank.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\IBank.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\IBank.cs",
+              "RelativeToolTip": "Common.Interfaces\\IBank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:06:05.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bookstore.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Bookstore\\Bookstore.cs",
+              "RelativeDocumentMoniker": "Bookstore\\Bookstore.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Bookstore\\Bookstore.cs",
+              "RelativeToolTip": "Bookstore\\Bookstore.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:01:38.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransactionCoordinator.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\TransactionCoordinator\\TransactionCoordinator.cs",
+              "RelativeDocumentMoniker": "TransactionCoordinator\\TransactionCoordinator.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\TransactionCoordinator\\TransactionCoordinator.cs",
+              "RelativeToolTip": "TransactionCoordinator\\TransactionCoordinator.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:51:01.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookValidatorService.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\BookValidatorService.cs",
+              "RelativeDocumentMoniker": "Validator\\BookValidatorService.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\BookValidatorService.cs",
+              "RelativeToolTip": "Validator\\BookValidatorService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:27:16.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bank.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Bank\\Bank.cs",
+              "RelativeDocumentMoniker": "Bank\\Bank.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Bank\\Bank.cs",
+              "RelativeToolTip": "Bank\\Bank.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:42:58.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Client\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Client\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAE8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T12:43:40.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Views\\Bookstore\\Success.cshtml",
+              "RelativeDocumentMoniker": "Client\\Views\\Bookstore\\Success.cshtml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Views\\Bookstore\\Success.cshtml",
+              "RelativeToolTip": "Client\\Views\\Bookstore\\Success.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwCkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T18:55:19.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Buy.cshtml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Views\\Bookstore\\Buy.cshtml",
+              "RelativeDocumentMoniker": "Client\\Views\\Bookstore\\Buy.cshtml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Views\\Bookstore\\Buy.cshtml",
+              "RelativeToolTip": "Client\\Views\\Bookstore\\Buy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T18:55:03.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ITransaction.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\ITransaction.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\ITransaction.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\ITransaction.cs",
+              "RelativeToolTip": "Common.Interfaces\\ITransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:05:00.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Views\\Home\\Success.cshtml",
+              "RelativeDocumentMoniker": "Client\\Views\\Home\\Success.cshtml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Views\\Home\\Success.cshtml",
+              "RelativeToolTip": "Client\\Views\\Home\\Success.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwEMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:55:53.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BookstoreController.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Controllers\\BookstoreController.cs",
+              "RelativeDocumentMoniker": "Client\\Controllers\\BookstoreController.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Controllers\\BookstoreController.cs",
+              "RelativeToolTip": "Client\\Controllers\\BookstoreController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T18:50:07.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IBookstore.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\IBookstore.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\IBookstore.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\IBookstore.cs",
+              "RelativeToolTip": "Common.Interfaces\\IBookstore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:05:33.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationManifest.xml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Zadatak\\ApplicationPackageRoot\\ApplicationManifest.xml",
+              "RelativeDocumentMoniker": "Zadatak\\ApplicationPackageRoot\\ApplicationManifest.xml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Zadatak\\ApplicationPackageRoot\\ApplicationManifest.xml",
+              "RelativeToolTip": "Zadatak\\ApplicationPackageRoot\\ApplicationManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-10T12:17:28.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ITransactionCoordinator.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\ITransactionCoordinator.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\ITransactionCoordinator.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\ITransactionCoordinator.cs",
+              "RelativeToolTip": "Common.Interfaces\\ITransactionCoordinator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:21:46.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ValidationResult.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\Models\\ValidationResult.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\Models\\ValidationResult.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\Models\\ValidationResult.cs",
+              "RelativeToolTip": "Common.Interfaces\\Models\\ValidationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:13:39.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBookValidatorService.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\IBookValidatorService.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\IBookValidatorService.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\IBookValidatorService.cs",
+              "RelativeToolTip": "Common.Interfaces\\IBookValidatorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:10:13.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StartupServices.xml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Zadatak\\StartupServices.xml",
+              "RelativeDocumentMoniker": "Zadatak\\StartupServices.xml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Zadatak\\StartupServices.xml",
+              "RelativeToolTip": "Zadatak\\StartupServices.xml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwC8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-10T12:18:17.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Client.cs",
+              "RelativeDocumentMoniker": "Client\\Client.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Client.cs",
+              "RelativeToolTip": "Client\\Client.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T18:42:44.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Local.5Node.xml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Zadatak\\ApplicationParameters\\Local.5Node.xml",
+              "RelativeDocumentMoniker": "Zadatak\\ApplicationParameters\\Local.5Node.xml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Zadatak\\ApplicationParameters\\Local.5Node.xml",
+              "RelativeToolTip": "Zadatak\\ApplicationParameters\\Local.5Node.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-10T12:18:15.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BankClient.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\Models\\BankClient.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\Models\\BankClient.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\Models\\BankClient.cs",
+              "RelativeToolTip": "Common.Interfaces\\Models\\BankClient.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:29:07.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Local.1Node.xml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Zadatak\\ApplicationParameters\\Local.1Node.xml",
+              "RelativeDocumentMoniker": "Zadatak\\ApplicationParameters\\Local.1Node.xml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Zadatak\\ApplicationParameters\\Local.1Node.xml",
+              "RelativeToolTip": "Zadatak\\ApplicationParameters\\Local.1Node.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-10T12:18:12.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\TransactionCoordinator\\Program.cs",
+              "RelativeDocumentMoniker": "TransactionCoordinator\\Program.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\TransactionCoordinator\\Program.cs",
+              "RelativeToolTip": "TransactionCoordinator\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBkAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:50:47.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\Models\\Book.cs",
+              "RelativeToolTip": "Common.Interfaces\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:06:42.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TransactionResult.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\Models\\TransactionResult.cs",
+              "RelativeDocumentMoniker": "Common.Interfaces\\Models\\TransactionResult.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Common.Interfaces\\Models\\TransactionResult.cs",
+              "RelativeToolTip": "Common.Interfaces\\Models\\TransactionResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T09:22:09.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ServiceManifest.xml",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\PackageRoot\\ServiceManifest.xml",
+              "RelativeDocumentMoniker": "Validator\\PackageRoot\\ServiceManifest.xml",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\PackageRoot\\ServiceManifest.xml",
+              "RelativeToolTip": "Validator\\PackageRoot\\ServiceManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-01T19:38:56.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Program.cs",
+              "RelativeDocumentMoniker": "Client\\Program.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Program.cs",
+              "RelativeToolTip": "Client\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:39:29.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Client\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Client\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Client\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T18:43:03.893Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

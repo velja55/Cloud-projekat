@@ -1,0 +1,42 @@
+﻿<h2>Purchase Completed</h2>
+<p>@ViewBag.Message</p>
+<hr />
+<h3>All available books:</h3>
+<table class="table table-bordered">
+    <tr>
+        <th>Name</th>
+        <th>Quantity</th>
+        <th>Price</th>
+    </tr>
+    @foreach (var book in ((Dictionary<string, Common.Interfaces.Models.Book>)ViewBag.AllBooks))
+    {
+        <tr>
+            <td>@book.Key</td>
+            <td>@book.Value.Quantity</td>
+            <td>@book.Value.Price</td>
+        </tr>
+    }
+</table>
+
+<h3>All clients:</h3>
+<table class="table table-bordered">
+    <tr>
+        <th>UserId</th>
+        <th>Name</th>
+        <th>Balance</th>
+        <th>Card Number</th>
+        <th>Expiration</th>
+        <th>CVV</th>
+    </tr>
+    @foreach (var cl in (List<Common.Interfaces.Models.BankClient>)ViewBag.AllClients)
+    {
+        <tr>
+            <td>@cl.Id</td>
+            <td>@cl.Name</td>
+            <td>@cl.Balance</td>
+            <td>@cl.CardNumber</td>
+            <td>@cl.Expiration</td>
+            <td>@cl.CVV</td>
+        </tr>
+    }
+</table>

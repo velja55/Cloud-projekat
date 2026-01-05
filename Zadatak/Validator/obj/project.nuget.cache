@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "ON6Vl+oWcaA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lukic\\Desktop\\master\\cloud\\Zadatak\\Validator\\Validator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.servicefabric\\11.3.475\\microsoft.servicefabric.11.3.475.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.servicefabric.data\\8.3.475\\microsoft.servicefabric.data.8.3.475.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.servicefabric.data.extensions\\8.3.475\\microsoft.servicefabric.data.extensions.8.3.475.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.servicefabric.data.interfaces\\8.3.475\\microsoft.servicefabric.data.interfaces.8.3.475.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.servicefabric.diagnostics.internal\\8.3.475\\microsoft.servicefabric.diagnostics.internal.8.3.475.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.servicefabric.fabrictransport.internal\\8.3.475\\microsoft.servicefabric.fabrictransport.internal.8.3.475.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.servicefabric.services\\8.3.475\\microsoft.servicefabric.services.8.3.475.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.servicefabric.services.remoting\\8.3.475\\microsoft.servicefabric.services.remoting.8.3.475.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.11\\microsoft.aspnetcore.app.runtime.win-x64.8.0.11.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.11\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.11.nupkg.sha512",
+    "C:\\Users\\lukic\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.11\\microsoft.netcore.app.runtime.win-x64.8.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}

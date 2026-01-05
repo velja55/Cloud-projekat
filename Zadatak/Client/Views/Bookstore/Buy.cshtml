@@ -1,0 +1,96 @@
+﻿@model Common.Interfaces.BookPurchase
+
+<h2>Buy a Book</h2>
+
+<!-- 1) Rezime validacionih grešaka -->
+@Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+<!-- 2) Prikaz poruke iz TransactionCoordinator-a -->
+@if (ViewBag.Message != null)
+{
+    <div class="alert alert-info">
+        @ViewBag.Message
+    </div>
+}
+
+@using (Html.BeginForm("Buy", "Bookstore", FormMethod.Post))
+{
+    <hr />
+    <h3>All available books:</h3>
+    <table class="table table-bordered">
+        <tr>
+            <th>Name</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+        @foreach (var book in ((Dictionary<string, Common.Interfaces.Models.Book>)ViewBag.AllBooks))
+        {
+            <tr>
+                <td>@book.Key</td>
+                <td>@book.Value.Quantity</td>
+                <td>@book.Value.Price</td>
+            </tr>
+        }
+    </table>
+
+    <h3>All clients:</h3>
+    <table class="table table-bordered">
+        <tr>
+            <th>UserId</th>
+            <th>Name</th>
+            <th>Balance</th>
+            <th>Card Number</th>
+            <th>Expiration</th>
+            <th>CVV</th>
+        </tr>
+        @foreach (var cl in (List<Common.Interfaces.Models.BankClient>)ViewBag.AllClients)
+        {
+            <tr>
+                <td>@cl.Id</td>
+                <td>@cl.Name</td>
+                <td>@cl.Balance</td>
+                <td>@cl.CardNumber</td>
+                <td>@cl.Expiration</td>
+                <td>@cl.CVV</td>
+            </tr>
+        }
+    </table>
+
+    <div>
+        @Html.LabelFor(m => m.BookName)
+        @Html.TextBoxFor(m => m.BookName, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.BookName, "", new { @class = "text-danger" })
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.Quantity)
+        @Html.TextBoxFor(m => m.Quantity, new { @class = "form-control", type = "number", min = "1" })
+        @Html.ValidationMessageFor(m => m.Quantity, "", new { @class = "text-danger" })
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.BuyerName)
+        @Html.TextBoxFor(m => m.BuyerName, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.BuyerName, "", new { @class = "text-danger" })
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.CardNumber)
+        @Html.TextBoxFor(m => m.CardNumber, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.CardNumber, "", new { @class = "text-danger" })
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.Expiration)
+        @Html.TextBoxFor(m => m.Expiration, new { @class = "form-control", placeholder = "MM/YY" })
+        @Html.ValidationMessageFor(m => m.Expiration, "", new { @class = "text-danger" })
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.CVV)
+        @Html.PasswordFor(m => m.CVV, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.CVV, "", new { @class = "text-danger" })
+    </div>
+
+    <button type="submit" class="btn btn-primary" style="margin-top:10px;">Buy</button>
+}

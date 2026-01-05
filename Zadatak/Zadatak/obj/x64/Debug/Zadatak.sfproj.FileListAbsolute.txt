@@ -1,0 +1,2 @@
+C:\Users\vladi\Desktop\Faks\Master\cloud\V1\Zadatak\Zadatak\obj\x64\Debug\Zadatak.sfproj.CoreCompileInputs.cache
+C:\Users\lukic\Desktop\master\cloud\Zadatak\Zadatak\obj\x64\Debug\Zadatak.sfproj.CoreCompileInputs.cache
